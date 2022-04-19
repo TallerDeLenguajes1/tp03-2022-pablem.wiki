@@ -2,7 +2,7 @@
 
 > La memoria dinámica se reserva en tiempo de ejecución, por lo tanto su tamaño puede cambiar durante este tiempo; mientras que la memoria estática es reservada al declarar una variable y no puede cambiarse ni liberarse durante la ejecución.
 
-#### **Características**
+### **Características**
 
 * M. Dinámica:
     - Suele estar alojada en el heap (o almacenamiento libre) está limitada sólo por la memoria que el sistema operativo permita direccionar a un proceso. 

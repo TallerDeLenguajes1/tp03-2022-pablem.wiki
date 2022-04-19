@@ -1,7 +1,7 @@
-** La "Wiki" ** 
+**La Wiki** 
 
-[Home](https://github.com/TallerDeLenguajes1/tp03-2022-pablem/wiki/Memoria-Din%C3%A1mica-y-Memoria-Est%C3%A1tica)
+* [Home](https://github.com/TallerDeLenguajes1/tp03-2022-pablem/wiki)
 
-** Las Memorias **
+**Las Memorias**
 
-[Características](https://github.com/TallerDeLenguajes1/tp03-2022-pablem/wiki/Memoria-Din%C3%A1mica-y-Memoria-Est%C3%A1tica) 
+* [Características](https://github.com/TallerDeLenguajes1/tp03-2022-pablem/wiki/Memoria-Din%C3%A1mica-y-Memoria-Est%C3%A1tica) 
